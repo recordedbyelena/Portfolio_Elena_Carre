@@ -1,0 +1,54 @@
+.backgroundimage{
+     background-image: url("./media/img/frame.jpg");
+     background-size: cover;
+}
+
+.title.is-1{
+     font-size: 150px !important;
+}
+
+.title.is-2{
+     font-size: 75px !important;
+}
+
+.title.is-6{
+     font-size: 40px !important;
+}
+
+.is-min-height{
+     min-height: 235px ;
+}
+.is-mini-height{
+     min-height: 400px ;
+}
+
+html{
+     scroll-behavior: smooth;
+     scroll-padding-top: 2%;
+}
+
+.rounded{
+     border-radius: 12px;
+}
+
+
+.karla {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.koulen{
+  font-family: "Koulen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.kapakana {
+  font-family: "Kapakana", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
